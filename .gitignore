@@ -1,0 +1,15 @@
+# ---------------------------------------------------------------------------
+# Internal build inputs — contain legacy placeholder company data and are not
+# part of the public website. Keep them out of the published repository.
+SPEC.txt
+tihuan.txt
+
+# Local QA harness and packaging artifacts
+_verify/
+dist/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
